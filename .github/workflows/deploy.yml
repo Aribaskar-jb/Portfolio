@@ -31,10 +31,6 @@ jobs:
         run: yarn install --frozen-lockfile
       - name: Build site
         run: yarn build --prefix-paths
-      - name: Set Pages source to GitHub Actions
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api "repos/${GITHUB_REPOSITORY}/pages" --method PUT --field build_type=workflow
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact
