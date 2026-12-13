@@ -1,12 +1,13 @@
 const config = require('./src/config');
 
 module.exports = {
+  pathPrefix: '/Portfolio',
   siteMetadata: {
     title: 'Aribaskar-jb',
     description:
       'Aribaskar-jb is a software engineer who specializes in building (and occasionally designing) exceptional digital experiences.',
-    siteUrl: 'https://aribaskar.tech/', // No trailing slash allowed!
-    image: 'src/images/og.png', // Path to your image you placed in the 'static' folder
+    siteUrl: 'https://aribaskar-jb.github.io/Portfolio', // No trailing slash allowed!
+    image: '/og.png',
     twitterUsername: '@JB_Aribaskar',
     thumbnail: 'src/images/og.png',
   },

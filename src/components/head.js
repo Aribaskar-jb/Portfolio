@@ -44,11 +44,11 @@ const Head = ({ title, description, image }) => {
       <html lang="en" />
 
       <meta name="description" content={seo.description} />
-      <meta name="image" content="https://aribaskar.tech/favicon-32x32.png" />
+      <meta name="image" content={`${siteUrl}/og.png`} />
 
       <meta property="og:title" content={seo.title} />
       <meta property="og:description" content={seo.description} />
-      <meta property="og:image" content="https://aribaskar.tech/og.png" />
+      <meta property="og:image" content={`${siteUrl}/og.png`} />
       <meta property="og:url" content={seo.url} />
       <meta property="og:type" content="website" />
 
