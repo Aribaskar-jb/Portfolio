@@ -60,18 +60,18 @@ const Hero = () => {
   }, []);
 
   const one = <h1>Hi, my name is</h1>;
-  const two = <h2 className="big-heading">Aribaskar-jb</h2>;
+  const two = <h2 className="big-heading">Aribaskar JB.</h2>;
   const three = <h3 className="big-heading">I build things for the web.</h3>;
   const four = (
     <>
       <p>
-        I'm a frontend developer specializing in accessible, visually appealing interfaces. I excel
-        at turning design concepts into exceptional web applications while staying updated with the
-        latest trends. Currently, I work at{' '}
-        <a href="https://nunnarilabs.com/" target="_blank" rel="noreferrer">
-          Nunnari Labs
+        I’m a Software Development Engineer specializing in building full-stack web applications,
+        rich-text editor systems, and AI-powered developer tools. Currently, I’m engineering
+        scalable products and RAG/MCP systems at{' '}
+        <a href="https://horizon56.io/" target="_blank" rel="noreferrer">
+          Horizon56
         </a>
-        , ready to collaborate on outstanding digital solutions. .
+        .
       </p>
     </>
   );

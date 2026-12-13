@@ -3,9 +3,9 @@ const config = require('./src/config');
 module.exports = {
   pathPrefix: '/Portfolio',
   siteMetadata: {
-    title: 'Aribaskar-jb',
+    title: 'Aribaskar JB',
     description:
-      'Aribaskar-jb is a software engineer who specializes in building (and occasionally designing) exceptional digital experiences.',
+      'Aribaskar JB is a Software Development Engineer specializing in full-stack web applications, rich-text editor systems, and AI-powered developer tools.',
     siteUrl: 'https://aribaskar-jb.github.io/Portfolio', // No trailing slash allowed!
     image: '/og.png',
     twitterUsername: '@JB_Aribaskar',
@@ -22,8 +22,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: 'Aribaskar-jb',
-        short_name: 'Aribaskar-jb',
+        name: 'Aribaskar JB',
+        short_name: 'Aribaskar JB',
         start_url: '/',
         background_color: config.colors.darkNavy,
         theme_color: config.colors.navy,

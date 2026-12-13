@@ -18,6 +18,10 @@ module.exports = {
       name: 'Linkedin',
       url: 'https://www.linkedin.com/in/aribaskar-jb/',
     },
+    {
+      name: 'Medium',
+      url: 'https://medium.com/@Aribaskar-jb',
+    },
   ],
 
   navLinks: [
@@ -25,10 +29,10 @@ module.exports = {
       name: 'About',
       url: '/#about',
     },
-    // {
-    //   name: 'Experience',
-    //   url: '/#jobs',
-    // },
+    {
+      name: 'Experience',
+      url: '/#jobs',
+    },
     {
       name: 'Work',
       url: '/#projects',

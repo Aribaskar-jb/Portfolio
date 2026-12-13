@@ -1,15 +1,15 @@
 ---
 date: '1'
-title: 'Bigbfe'
+title: 'Student Automation (kgex/bigbfe)'
 cover: './Bigbfe.png'
 github: 'https://github.com/kgex/bigbfe'
 external: 'https://github.com/kgex/bigbfe'
 tech:
   - React
+  - Material UI
   - Axios
-  - yup
   - React Router
-  - formik
+  - Formik
 ---
 
-I've contributed to the group project "BigBFE" led by KGEX. This student management system, built with React, Axios, Express.js, MongoDB, and various other tools, facilitates connections between students and industry experts, along with providing access to work opportunities. It's a collaborative effort that offers a seamless and enriching experience for all users.
+Developed a responsive React-based student management system with Material UI, optimizing component rendering performance and facilitating connections between students and industry experts alongside access to work opportunities.

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Helmet } from 'react-helmet';
-import { Link } from 'gatsby';
+import { Link, withPrefix } from 'gatsby';
 import styled from 'styled-components';
 import { navLinks } from '@config';
 import { KEY_CODES } from '@utils';
@@ -267,7 +267,9 @@ const Menu = () => {
             )}
 
             <a
-              href="https://drive.google.com/file/d/17xJa90U0iv6ByjkZdG93lQp5nlvbFe_V/view?usp=sharing"
+              href={withPrefix('/resume.pdf')}
+              target="_blank"
+              rel="noopener noreferrer"
               className="resume-link">
               Resume
             </a>

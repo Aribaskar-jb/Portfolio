@@ -125,7 +125,16 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
-  const skills = ['JavaScript (ES6+)', 'TypeScript', 'React', 'Next js', 'Node.js', 'Express.js'];
+  const skills = [
+    'TypeScript / JS (ES6+)',
+    'Vue.js / Angular',
+    'React / Next.js',
+    '.NET (C#) / FastAPI',
+    'GraphQL',
+    'ProseMirror / Tiptap',
+    'MCP Servers / RAG',
+    'MongoDB / Git',
+  ];
 
   return (
     <StyledAboutSection id="about" ref={revealContainer}>
@@ -135,21 +144,35 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hello there! I'm Aribaskar-jb, and I'm passionate about Front End Development. With
-              over two years of experience in the field, I've had the opportunity to work with a
-              wide range of technologies, including React, JavaScript, and TypeScript. My projects
-              have spanned various domains, from medical systems to management platforms.
-              <br />
-              <br />
-              During my journey, I've acquired a deep understanding of web development best
-              practices. This knowledge has empowered me to create high-performance user interfaces
-              and quickly prototype new designs. I also excel in problem-solving and debugging,
-              ensuring the delivery of top-notch software solutions for clients.
-              <br />
-              <br />
-              Currently, I'm continually expanding my knowledge in front-end development and
-              learning the intricacies of Back End development with Node.js, allowing me to build
-              robust and scalable server-side applications.
+              Hello! I’m Aribaskar JB, a Software Development Engineer with a Bachelor of Computer
+              Applications (BCA) from KGCAS Institution and a focus on building reliable,
+              high-performance web applications and intelligent developer tooling.
+            </p>
+            <p>
+              Previously, I spent over two years at{' '}
+              <a href="https://www.kovai.co/" target="_blank" rel="noreferrer">
+                Kovai.co
+              </a>{' '}
+              building core rich-text editor extensions for Document360 using ProseMirror and
+              Tiptap, leading an end-to-end PDF export revamp, and optimizing complex Angular and
+              NodeView architectures—following earlier frontend internships at{' '}
+              <a href="https://nunnarilabs.com/" target="_blank" rel="noreferrer">
+                Nunnari Labs
+              </a>{' '}
+              and{' '}
+              <a href="https://savemom.in/" target="_blank" rel="noreferrer">
+                SaveMom
+              </a>
+              .
+            </p>
+            <p>
+              Today at{' '}
+              <a href="https://horizon56.io/" target="_blank" rel="noreferrer">
+                Horizon56
+              </a>
+              , I work across .NET, Vue/TypeScript, and GraphQL—improving RAG search with LLM
+              re-ranking, building MCP servers for Claude Code agents, and engineering real-time
+              GraphQL subscription services.
             </p>
             <p>Here are a few technologies I’ve been working with recently:</p>
           </div>
